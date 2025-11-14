@@ -1,0 +1,663 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Urbanist:ital,wght@0,100..900;1,100..900&display=swap');
+
+@font-face {
+    font-family: "Gamestation";
+    src: url("/fonts/Gamestation-Extend.woff2") format("woff2"),
+        url("/fonts/Gamestation-Extend.woff") format("woff");
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    max-width: 1600px;
+    margin: 0 auto;
+}
+
+.container {
+    width: 80%;
+    margin: 0 auto;
+}
+
+nav .container {
+    width: 90%;
+    margin: 0 auto;
+}
+
+nav {
+    background-color: #232122;
+    padding: 25px 0;
+}
+
+nav .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 40px;
+}
+
+.nav_a {
+    color: white;
+    font-family: "Inter", sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-decoration: none;
+}
+.nav_a:hover{
+    color: #e72222;
+}
+
+.srch {
+    background: none;
+    outline: none;
+    border: 1px solid #FFFFFF99;
+    border-radius: 26px;
+    padding: 10px 20px;
+    color: white;
+    width: 407px;
+}
+.srch:hover{
+    border: 1px solid #e72222;
+}
+
+.lupa {
+    transform: translateX(-60px);
+}
+
+.btn {
+    border: 1px solid red;
+    border-radius: 34px;
+    background-color: inherit;
+    padding: 9.5px 62.5px;
+}
+.btn:hover{
+    border: 1px solid black;
+    background-color: #e72222;
+    /* transform: translateY(-5px); */
+    .btn_a{
+        color: black;
+    }
+    box-shadow: 5px 10px 40px 3px rgb(74, 73, 73);
+}
+.btn_a{
+    color: white;
+    text-decoration: none;
+}
+.leng {
+    display: flex;
+    gap: 15px;
+}
+
+.RU {
+    background-color: inherit;
+    color: white;
+    font-weight: 100;
+}
+.RU:hover{
+    color: #e72222;
+    border-color: #e72222;
+}
+
+.RU:focus {
+    background-color: #232122;
+}
+
+/* CARD1  */
+
+.card1 {
+    background-color: black;
+    padding: 42px 0;
+}
+
+.card1 .container {
+    display: flex;
+    justify-content: space-between;
+}
+
+.card1_select {
+    background-color: inherit;
+    color: white;
+    width: 181px;
+    border: none;
+    padding-bottom: 11px;
+    border-bottom: 1px solid white;
+}
+.card1_select:hover{
+    color: #e72222;
+    border-bottom: 1px solid #e72222;
+}
+.card1_select:focus {
+    background-color: #232122;
+}
+
+.card1_btn {
+    background-color: #e72222;
+    border-radius: 34px;
+    border: none;
+    padding: 9.5px 35.5px;
+}
+.card1_btn:hover{
+    background-color: #e72222;
+    box-shadow: 5px 10px 40px 3px rgb(226, 67, 14);
+    transform: translateY(-5px);
+    .card1_btn_a{
+        color: black;
+    }
+}
+.card1_btn_a{
+    color: white;
+    text-decoration: none;
+}
+
+/* CARD2  */
+
+.card2 {
+    background-color: #222222;
+    background-image: url(./images/card2_img.png);
+    width: 100%;
+    height: 663px;
+    background-repeat: no-repeat;
+    background-position: right, center;
+    background-size: contain;
+}
+
+.card2_p {
+    background-color: inherit;
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 130%;
+    letter-spacing: 0%;
+    color: white;
+    padding-left: 115px;
+    padding-top: 50px;
+    padding-bottom: 35px;
+    width: 50%;
+    font-family: "Inter", sans-serif;
+}
+.card2_p:hover{
+    color: #e72222;
+}
+
+.card2_btn {
+    background-color: #e72222;
+    border: none;
+    border-radius: 43px;
+    padding: 15.5px 44px;
+    margin-left: 115px;
+}
+.card2_btn:hover{
+    background-color: #e72222;
+    box-shadow: 5px 10px 40px 3px rgb(226, 67, 14);
+    transform: translateY(-5px);
+    .card2_a{
+        color: black;
+    }
+}
+
+.card2_a {
+    background-color: inherit;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: white;
+    text-decoration: none;
+}
+
+.card2_h2 {
+    font-family: "Gamestation", sans-serif;
+    font-weight: 400;
+    font-size: 56px;
+    line-height: 125%;
+    letter-spacing: 2%;
+    text-transform: uppercase;
+    padding-top: 117px;
+    width: 50%;
+    color: white;
+}
+.card2_h2:hover{
+    color: #e72222;
+    span{
+        color: white;
+    }
+}
+
+span {
+    color: #E52D27;
+}
+
+/* CARD / */
+
+.card3 .container {
+    display: flex;
+    justify-content: space-between;
+    position: relative;
+}
+
+.card3 {
+    background-image: url(./images/card3_bg.png);
+    background-repeat: no-repeat;
+    background-position: right, center;
+    background-size: contain;
+    background-color: black;
+    padding-bottom: 0px;
+    
+}
+
+.card3_h3 {
+    font-family: "Gamestation", sans-serif;
+    font-weight: 400;
+    font-style: Extend;
+    font-size: 32px;
+    line-height: 120%;
+    letter-spacing: 2%;
+    text-transform: uppercase;
+    color: #B31217;
+    padding-top: 200px;
+    margin-bottom: 40px;
+}
+.card3_h3:hover{
+    color: white;
+}
+
+.card3_h2 {
+    font-family: "Gamestation", sans-serif;
+    font-weight: 400;
+    font-style: Extended;
+    font-size: 42px;
+    line-height: 120%;
+    letter-spacing: 2%;
+    text-transform: uppercase;
+    color: white;
+    margin-bottom: 30px;
+    width: 70%;
+}
+.card3_h2:hover{
+    color: #e72222;
+}
+
+
+.wrap {
+    display: flex;
+    width: 50%;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.card3_btn {
+    padding: 10px 19px;
+    color: white;
+    border-radius: 43px;
+    background-color: inherit;
+    border: 0.1px solid #B31217;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 0%;
+}
+.card3_btn_a{
+    text-decoration: none;
+    color: white;
+}
+.card3_btn:hover{
+    border: none;
+    background-color: white;
+    .card3_btn_a{
+        color: black;
+    }
+    box-shadow: 5px 10px 10px 3px rgb(74, 73, 73);
+}
+.card3_img {
+    position: absolute;
+    padding-top: 100px;
+    right: 0px;
+}
+
+/* CARD4  */
+
+.card4 {
+    background-color: black;
+    padding-bottom: 165px;
+}
+
+.hero {
+    display: flex;
+    justify-content: space-between;
+    position: relative;
+}
+
+.hero_d1 {
+    margin-bottom: 380px;
+    padding-left: 68px;
+}
+
+.hero_d2 {
+    padding-left: 68px;
+    padding-top: 100px;
+}
+
+.hero_d3 {
+    margin-bottom: 247px;
+    padding-left: 70px;
+    padding-top: 80px;
+}
+
+.hero_box1 {
+    width: 38%;
+}
+
+.hero_box2 {
+    width: 38%;
+}
+
+.center {
+    position: absolute;
+    padding-top: 200px;
+    right: 490px;
+    z-index: 1;
+}
+
+.b1 {
+    position: absolute;
+    padding-top: 210px;
+    right: 800px;
+    z-index: 10;
+}
+
+.b2 {
+    position: absolute;
+    padding-top: 510px;
+    right: 720px;
+    z-index: 10;
+}
+
+.b3 {
+    position: absolute;
+    padding-top: 530px;
+    right: 480px;
+    z-index: 10;
+}
+
+.b4 {
+    position: absolute;
+    padding-top: 210px;
+    right: 450px;
+    z-index: 10;
+}
+
+.hero_h2 {
+    font-family: "Gamestation", sans-serif;
+    font-weight: 400;
+    font-style: Extended;
+    font-size: 42px;
+    line-height: 100%;
+    letter-spacing: 2%;
+    text-transform: uppercase;
+    color: #FFFFFF;
+    padding-bottom: 15px;
+}
+.hero_h2:hover{
+    color: #e72222;
+}
+
+.hero_p {
+    font-family: "Inter", sans-serif;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 18px;
+    line-height: 120%;
+    letter-spacing: 0%;
+    color: #FFFFFFB2;
+}
+.hero_p:hover{
+    color: #B31217;
+}
+
+.card4_btn {
+    padding: 9.5px 77px;
+    background-color: #e72222;
+    border-radius: 34px;
+    border: none;
+    display: block;
+    margin: 0 auto;
+    margin-top: 50px;
+}
+.card4_btn:hover{
+    background-color: #e72222;
+    box-shadow: 5px 10px 40px 3px rgb(226, 67, 14);
+    transform: translateY(-5px);
+    .card4_a{
+        color: black;
+    }
+}
+
+.card4_a {
+    font-family: "Inter", sans-serif;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 16px;
+    leading-trim: NONE;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-decoration: none;
+    color: white;
+}
+
+/* CARD5  */
+
+.card5 {
+    background-image: url(./images/card5_bg.png);
+    z-index: -1;
+}
+
+.card5 .container {
+    z-index: 10;
+}
+
+.card5_box {
+    width: 50%;
+
+}
+
+.card5_h2 {
+    font-family: "Gamestation", sans-serif;
+    font-weight: 400;
+    font-style: Extended;
+    font-size: 42px;
+    line-height: 100%;
+    letter-spacing: 2%;
+    text-transform: uppercase;
+    color: #FFFFFF;
+    padding-bottom: 50px;
+}
+.card5_h2:hover{
+    color: #e72222;
+}
+
+.card5 h3 {
+    padding-top: 50px;
+}
+
+.card5_p {
+    font-family: "Inter", sans-serif;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 24px;
+    line-height: 120%;
+    letter-spacing: 0%;
+    color: white;
+    z-index: 10;
+}
+.card5_p:hover{
+    color: #B31217;
+}
+
+.card5 .card4_btn {
+    margin-left: 0;
+}
+
+.card5_d1 {
+    margin-bottom: 67px;
+}
+
+.card5_d2 {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+.minibox1 {
+    width: 46%;
+    margin-bottom: 55px;
+}
+
+.minibox3 {
+    width: 46%;
+    margin-bottom: 60px;
+}
+
+.minibox2 {
+    width: 50%;
+}
+
+.minibox4 {
+    width: 50%;
+}
+
+.bg1 {
+    position: absolute;
+    /* transform: translate(0PX, -1000PX); */
+    z-index: -1;
+}
+
+.bg2 {
+    position: absolute;
+    transform: translate(0PX, -240PX);
+    z-index: 1;
+}
+
+/* MIDDLE  */
+
+.middle {
+    background-color: black;
+    height: 200px;
+}
+
+/* CARD6  */
+
+.card6 {
+    background-color: #222222;
+}
+
+.container6 {
+    margin: 0 auto;
+    width: 80%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.card6 h3 {
+    padding-top: 50px;
+    width: 68%;
+}
+
+.card6_d {
+    width: 55%;
+    margin-top: -140px;
+}
+
+.card6_h4 {
+    font-family: "Gamestation", sans-serif;
+    font-weight: 400;
+    font-style: Extended;
+    font-size: 24px;
+    line-height: 100%;
+    letter-spacing: 2%;
+    text-transform: uppercase;
+    color: #FFFFFFCC;
+    margin-top: 100px;
+    margin-bottom: 40px;
+}
+.card6_h4:hover{
+    color: #B31217;
+}
+
+.card6_p {
+    font-family: "Inter", sans-serif;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 24px;
+    line-height: 120%;
+    letter-spacing: 0%;
+    color: white;
+    width: 65%;
+}
+.card6_p:hover{
+    color: #e72222;
+}
+
+.card6_img {
+    margin-top: 140px;
+    margin-bottom: 100px;
+}
+
+.card6_bg {
+    position: absolute;
+    padding-top: 50px;
+    transform: translateX(800px);
+}
+
+/* FOOTER  */
+
+.container_end {
+    width: 70%;
+    margin: 0 auto;
+}
+
+footer {
+    background-color: black;
+}
+
+.footer_logo {
+    display: block;
+    margin: 0 auto;
+    padding-top: 100px;
+    margin-bottom: 22.16px;
+}
+
+.footer_ul {
+    display: flex;
+    border-top: 0.1px solid gray;
+    padding: 30px 0px;
+    gap: 104px;
+    justify-content: center;
+    margin-bottom: 26px;
+}
+
+.footer_a {
+    text-decoration: none;
+    font-family: "Inter", sans-serif;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 18px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #FFFFFFCC;
+}
+.footer_a:hover{
+    color: #e72222;
+}
